@@ -1,0 +1,45 @@
+{
+  "cellpose": "3.1.1.1",
+  "release_commit": "fb22843e70d03f7884c301b7b72bedd7d9c3d2d9",
+  "torch": "2.8.0",
+  "device": "mps",
+  "params": {
+    "diameter": 0,
+    "channels": [
+      2,
+      1
+    ],
+    "normalize": true,
+    "invert": false,
+    "batch_size": 8,
+    "tile_overlap": 0.5,
+    "flow_threshold": 0.4,
+    "cellprob_threshold": 0.0,
+    "augment": true,
+    "bsize": 224,
+    "niter": null
+  },
+  "network_diameter_mean": 30.0,
+  "checkpoints": {
+    "cyto3": "2dc3087a8abd7da46d1ab0ddd5824639933cc3ff63b382af3fa1939a392db93c",
+    "size_cyto3.npy": "87f91feb48019b4dfb0400e7bbb89aca5873368686815aa7b4431c0faee97fc5"
+  },
+  "strict_loading": true,
+  "image_loader": "cellpose.io.imread native uint16 RGB",
+  "legacy_8bit_control": false,
+  "red_channel_zero_images": 52,
+  "verified_green_primary": true,
+  "mask_loader": "cellpose.io.imread uint16 instance IDs",
+  "n": 68,
+  "mps_fallback": "0",
+  "dependencies": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "numba": "0.68.1",
+    "opencv-python-headless": "4.11.0.86",
+    "pillow": "13.0.0"
+  },
+  "size_estimator": "external_assets/checkpoints/Cellpose/size_cyto3.npy",
+  "input_archive_sha256": "1f11225ab5a3264276048f4bb68a391ea033ccc448eb02f27b3b64718182c924",
+  "portable_copy_note": "Only the machine-specific size estimator path was expressed relative to the external asset root."
+}

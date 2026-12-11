@@ -1,0 +1,18 @@
+dataset,model,metric,paper_score_percent,local_score_percent,descriptive_difference_pp,strict_reproduction_error_pp,protocol_match,status,n,reason,previous_local_percent,corrected_minus_previous_pp,sd_pp,sem_pp
+Cellpose test,cyto3,AP@0.5,77.10,74.28,-2.82,N/A,False,PARTIAL_REPRODUCTION,68,Official PNG green primary/red auxiliary; original prepared TIFF/flow identity unverified.,42.12,32.16,23.04,2.79
+Cellpose test,Dataset-specific,AP@0.5,78.60,N/A,N/A,N/A,False,NOT_RUN,N/A,Published specialist configuration not evaluated.,N/A,N/A,N/A,N/A
+Cellpose test,cyto3 / clean,Mean AP@0.50–0.95,N/A,18.93,N/A,N/A,False,INDEPENDENT_EVALUATION,68,No corresponding published metric for this experiment.,N/A,N/A,N/A,N/A
+Cellpose test,cyto3 / clean,Foreground Dice,N/A,62.34,N/A,N/A,False,INDEPENDENT_EVALUATION,68,No corresponding published metric for this experiment.,N/A,N/A,N/A,N/A
+Cellpose test,cyto3 / clean,Foreground IoU,N/A,50.02,N/A,N/A,False,INDEPENDENT_EVALUATION,68,No corresponding published metric for this experiment.,N/A,N/A,N/A,N/A
+Zheng2018,cyto3 / clean,AP@0.5,N/A,31.95,N/A,N/A,False,INDEPENDENT_EVALUATION,400,No corresponding published metric for this experiment.,N/A,N/A,N/A,N/A
+Zheng2018,cyto3 / clean,Mean AP@0.50–0.95,N/A,24.65,N/A,N/A,False,INDEPENDENT_EVALUATION,400,No corresponding published metric for this experiment.,N/A,N/A,N/A,N/A
+Zheng2018,cyto3 / clean,Foreground Dice,N/A,64.01,N/A,N/A,False,INDEPENDENT_EVALUATION,400,No corresponding published metric for this experiment.,N/A,N/A,N/A,N/A
+Zheng2018,cyto3 / clean,Foreground IoU,N/A,56.45,N/A,N/A,False,INDEPENDENT_EVALUATION,400,No corresponding published metric for this experiment.,N/A,N/A,N/A,N/A
+Zheng2018,cyto3 / poisson_noisy,AP@0.5,N/A,5.25,N/A,N/A,False,INDEPENDENT_EVALUATION,400,No corresponding published metric for this experiment.,N/A,N/A,N/A,N/A
+Zheng2018,cyto3 / poisson_noisy,Mean AP@0.50–0.95,N/A,2.50,N/A,N/A,False,INDEPENDENT_EVALUATION,400,No corresponding published metric for this experiment.,N/A,N/A,N/A,N/A
+Zheng2018,cyto3 / poisson_noisy,Foreground Dice,N/A,5.50,N/A,N/A,False,INDEPENDENT_EVALUATION,400,No corresponding published metric for this experiment.,N/A,N/A,N/A,N/A
+Zheng2018,cyto3 / poisson_noisy,Foreground IoU,N/A,4.52,N/A,N/A,False,INDEPENDENT_EVALUATION,400,No corresponding published metric for this experiment.,N/A,N/A,N/A,N/A
+Zheng2018,cyto3 / poisson_restored,AP@0.5,N/A,30.61,N/A,N/A,False,INDEPENDENT_EVALUATION,400,No corresponding published metric for this experiment.,N/A,N/A,N/A,N/A
+Zheng2018,cyto3 / poisson_restored,Mean AP@0.50–0.95,N/A,21.89,N/A,N/A,False,INDEPENDENT_EVALUATION,400,No corresponding published metric for this experiment.,N/A,N/A,N/A,N/A
+Zheng2018,cyto3 / poisson_restored,Foreground Dice,N/A,66.87,N/A,N/A,False,INDEPENDENT_EVALUATION,400,No corresponding published metric for this experiment.,N/A,N/A,N/A,N/A
+Zheng2018,cyto3 / poisson_restored,Foreground IoU,N/A,57.37,N/A,N/A,False,INDEPENDENT_EVALUATION,400,No corresponding published metric for this experiment.,N/A,N/A,N/A,N/A

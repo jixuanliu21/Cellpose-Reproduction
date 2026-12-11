@@ -1,0 +1,18 @@
+{
+  "cff-version": "1.2.0",
+  "message": "If using these reproduction materials, cite this project and the original study identified in the asset manifest.",
+  "title": "Cellpose-Reproduction",
+  "type": "software",
+  "authors": [
+    {
+      "name": "HemaAgent"
+    }
+  ],
+  "references": [
+    {
+      "type": "generic",
+      "title": "Cellpose3: one-click image restoration for improved cellular segmentation",
+      "doi": "10.1038/s41592-025-02595-5"
+    }
+  ]
+}
